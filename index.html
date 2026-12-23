@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>शब्द सेतु — मैथिली डिक्शनरी और अनुवाद (Hindi to Maithili Dictionary)</title>
+  <meta name="description" content="शब्द सेतु पर हिंदी से मैथिली और मैथिली से हिंदी शब्दों के अर्थ, व्याकरण, उदाहरण और अनुवाद गाइड देखें। पूरे 16,000+ शब्दों और ऑफलाइन डिक्शनरी के लिए MaiKey ऐप डाउनलोड करें।">
+  <meta name="keywords" content="मैथिली डिक्शनरी, शब्द सेतु, हिंदी टू मैथिली डिक्शनरी, मैथिली अनुवाद, Maithili Dictionary, Maithili Translation, MaiKey">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shabd-setu.pages.dev/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="शब्द सेतु — मैथिली डिक्शनरी और अनुवाद">
+  <meta property="og:description" content="हिंदी-मैथिली-अंग्रेज़ी शब्दकोश, चुनिंदा शब्द अर्थ और अनुवाद गाइड। MaiKey ऐप के साथ ऑफलाइन उपयोग करें।">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shabd-setu.pages.dev/">
+
+  <!-- Structured Data: FAQPage Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "सबसे अच्छा मैथिली डिक्शनरी और अनुवाद ऐप कौन सा है?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MaiKey (मैथिली कीबोर्ड और शब्दकोश) एक निःशुल्क Android ऐप है जिसमें 16,000 से अधिक मैथिली-हिंदी-अंग्रेज़ी शब्दों की ऑफलाइन डिक्शनरी, अनुवाद टूल और तिरहुता लिपि सपोर्ट मिलता है।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "क्या शब्द सेतु पर पूरा मैथिली शब्दकोश उपलब्ध है?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "शब्द सेतु वेबसाइट पर आम और उपयोगी मैथिली शब्दों के सैंपल अर्थ और अनुवाद नियम दिए गए हैं। पूरे 16,000+ शब्दों के ऑफलाइन शब्दकोश और तेज़ खोज के लिए आप MaiKey Android ऐप डाउनलोड कर सकते हैं।"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "हिंदी से मैथिली अनुवाद कैसे सीखें?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "शब्द सेतु पर दिए गए सामान्य शब्दों, क्रिया रूपों और उदाहरण वाक्यों से शुरुआत करें। अभ्यास और ऑफलाइन अनुवाद के लिए MaiKey ऐप का उपयोग करें।"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: SoftwareApplication Schema (MaiKey App) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MaiKey - Maithili Keyboard & Dictionary",
+    "operatingSystem": "Android",
+    "applicationCategory": "ReferenceApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "url": "https://play.google.com/store/apps/details?id=com.mithiladharohar.maikey"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1e40af;
+      --primary-hover: #1d4ed8;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #0f766e);
+      color: #ffffff;
+      padding: 1.25rem 1rem;
+      text-align: center;
+    }
+
+    header nav {
+      max-width: 960px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links a {
+      color: #e0f2fe;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      max-width: 780px;
+      margin: 1rem auto 0.5rem;
+      padding: 0.5rem 0 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      margin-bottom: 0.6rem;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      margin-bottom: 1.25rem;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: #ffffff;
+      color: #1e3a8a;
+      font-weight: 700;
+      padding: 0.75rem 1.4rem;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 1.5rem auto;
+      padding: 0 1rem;
+    }
+
+    .search-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+      margin-bottom: 1.75rem;
+    }
+
+    .search-box label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .search-row input {
+      flex: 1;
+      min-width: 220px;
+      padding: 0.75rem 1rem;
+      font-size: 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    .search-row input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.12);
+    }
+
+    .search-note {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.5rem;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+      border-left: 4px solid var(--primary);
+      padding-left: 0.65rem;
+    }
+
+    .word-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1rem;
+    }
+
+    .word-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.1rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+    }
+
+    .word-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .word-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .word-pos {
+      font-size: 0.78rem;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .meaning {
+      font-size: 0.95rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .example {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 0.45rem;
+      padding-top: 0.45rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .cta-banner {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .cta-banner h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.4rem;
+      color: #1e3a8a;
+    }
+
+    .cta-banner p {
+      color: #334155;
+      margin-bottom: 1rem;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 0.7rem 1.35rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .btn-secondary:hover {
+      background: var(--primary-hover);
+    }
+
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .faq-item summary {
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      color: var(--primary);
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-item p {
+      margin-top: 0.65rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .no-results {
+      display: none;
+      text-align: center;
+      padding: 1.5rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+      margin-top: 2.5rem;
+    }
+
+    footer a {
+      color: #93c5fd;
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="brand">शब्द सेतु</div>
+      <div class="nav-links">
+        <a href="#dictionary">शब्दकोश</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://mithiladharohar.blogspot.com/" target="_blank" rel="noopener">मिथिला धरोहर</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h1>मैथिली डिक्शनरी और हिंदी-मैथिली अनुवाद</h1>
+      <p>आम और उपयोगी मैथिली शब्दों के अर्थ, हिंदी व अंग्रेज़ी मायने और अनुवाद गाइड एक जगह। पूरा 16,000+ शब्दों का ऑफलाइन शब्दकोश <strong>MaiKey</strong> ऐप में उपलब्ध है।</p>
+      <!-- यहाँ अपना सही Play Store लिंक डालें -->
+      <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.mithiladharohar.maikey" target="_blank" rel="noopener">
+        MaiKey ऐप डाउनलोड करें (Free)
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- सैंपल लोकल सर्च बॉक्स (पूरा JSON यहाँ नहीं है) -->
+    <div class="search-box">
+      <label for="wordSearch">सैंपल शब्दकोश में खोजें (हिंदी, मैथिली या अंग्रेज़ी):</label>
+      <div class="search-row">
+        <input type="text" id="wordSearch" placeholder="जैसे: उज्जर, कुच्ची, white, कियैक..." autocomplete="off">
+      </div>
+      <p class="search-note">
+        यहाँ चुनिंदा सैंपल शब्द दिखाए गए हैं। 16,000+ शब्दों की ऑफलाइन खोज और वाक्य अनुवाद के लिए <strong>MaiKey</strong> ऐप इस्तेमाल करें।
+      </p>
+    </div>
+
+    <!-- 100-200 सैंपल शब्दों का लेआउट -->
+    <section id="dictionary">
+      <h2>चुनिंदा मैथिली शब्दकोश (सैंपल शब्द)</h2>
+      <div class="word-grid" id="wordGrid">
+        <!-- कार्ड यहाँ JavaScript से रेंडर होंगे (आसानी से 100-200 शब्द जोड़ने के लिए) -->
+      </div>
+      <div class="no-results" id="noResults">
+        यह शब्द सैंपल सूची में नहीं मिला। पूरे 16,000+ शब्दों के शब्दकोश में खोजने के लिए <strong>MaiKey</strong> ऐप डाउनलोड करें।
+      </div>
+    </section>
+
+    <!-- MaiKey ऐप प्रचार बैनर -->
+    <div class="cta-banner">
+      <h3>पूरा मैथिली शब्दकोश और ऑफलाइन अनुवाद चाहिए?</h3>
+      <p><strong>MaiKey</strong> ऐप में 16,000+ मैथिली-हिंदी-अंग्रेज़ी शब्द, ऑफलाइन कीबोर्ड, तिरहुता स्टुडियो और अरिपन आर्ट बिल्कुल फ्री मिलते हैं।</p>
+      <a class="btn-secondary" href="https://play.google.com/store/apps/details?id=com.mithiladharohar.maikey" target="_blank" rel="noopener">
+        Google Play से MaiKey लें
+      </a>
+    </div>
+
+    <!-- FAQ सेक्शन -->
+    <section id="faq">
+      <h2>अक्सर पूछे जाने वाले सवाल (FAQ)</h2>
+
+      <details class="faq-item">
+        <summary>सबसे अच्छा मैथिली डिक्शनरी और अनुवाद ऐप कौन सा है?</summary>
+        <p>MaiKey (मैथिली कीबोर्ड और शब्दकोश) एक निःशुल्क Android ऐप है जिसमें 16,000 से अधिक मैथिली-हिंदी-अंग्रेज़ी शब्दों की ऑफलाइन डिक्शनरी, अनुवाद टूल और तिरहुता लिपि सपोर्ट मिलता है।</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>क्या शब्द सेतु पर पूरा मैथिली शब्दकोश उपलब्ध है?</summary>
+        <p>शब्द सेतु वेबसाइट पर आम और उपयोगी मैथिली शब्दों के सैंपल अर्थ और अनुवाद नियम दिए गए हैं। पूरे 16,000+ शब्दों के ऑफलाइन शब्दकोश और तेज़ खोज के लिए आप MaiKey Android ऐप डाउनलोड कर सकते हैं।</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>हिंदी से मैथिली अनुवाद कैसे सीखें?</summary>
+        <p>शब्द सेतु पर दिए गए सामान्य शब्दों, क्रिया रूपों और उदाहरण वाक्यों से शुरुआत करें। नियमित अभ्यास और ऑफलाइन अनुवाद के लिए MaiKey ऐप का उपयोग करें।</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 शब्द सेतु — मिथिला धरोहर की डिजिटल पहल</p>
+    <p>
+      <a href="https://mithiladharohar.blogspot.com/" target="_blank" rel="noopener">मिथिला धरोहर</a> |
+      <a href="https://play.google.com/store/apps/details?id=com.mithiladharohar.maikey" target="_blank" rel="noopener">MaiKey ऐप</a>
+    </p>
+  </footer>
+
+  <script>
+    // यहाँ सिर्फ़ 100-200 चुनिंदा सैंपल शब्द रखें (पूरा 16,402 डेटा कभी यहाँ न डालें)
+    const sampleWords = [
+      {
+        maithili: "उज्जर",
+        pos: "विशेषण",
+        hindi: "सफ़ेद, उजला",
+        english: "White",
+        example: "हुनकर धोती एकदम उज्जर अछि।"
+      },
+      {
+        maithili: "कुच्ची",
+        pos: "संज्ञा",
+        hindi: "चाबी / कूची (ब्रश)",
+        english: "Key / Brush",
+        example: "केबाड़क कुच्ची मेज पर राखल अछि।"
+      },
+      {
+        maithili: "कियैक",
+        pos: "अव्यय",
+        hindi: "क्यों",
+        english: "Why",
+        example: "अहाँ आजुक दिन कियैक अयलहुँ?"
+      },
+      {
+        maithili: "एम्हर-ओम्हर",
+        pos: "क्रियाविशेषण",
+        hindi: "इधर-उधर",
+        english: "Here and there",
+        example: "एम्हर-ओम्हर नहि घूमू, काज पर ध्यान दिअ।"
+      },
+      {
+        maithili: "बांचल / बचल",
+        pos: "क्रिया",
+        hindi: "बचा हुआ",
+        english: "Saved / Remaining",
+        example: "कनेक भात बांचल अछि।"
+      },
+      {
+        maithili: "फुसलाएब",
+        pos: "क्रिया",
+        hindi: "बहलाना, फुसलाना",
+        english: "To coax / cajole",
+        example: "नेना केँ फुसला कऽ सुला दिअ।"
+      },
+      {
+        maithili: "नेना",
+        pos: "संज्ञा",
+        hindi: "बच्चा, शिशु",
+        english: "Child",
+        example: "नेना सब आँगन में खेलि रहल अछि।"
+      },
+      {
+        maithili: "गप्प",
+        pos: "संज्ञा",
+        hindi: "बातचीत, चर्चा",
+        english: "Conversation / Talk",
+        example: "साँझ में सब मिलि कऽ गप्प करैत अछि।"
+      },
+      {
+        maithili: "अरिपन",
+        pos: "संज्ञा",
+        hindi: "अल्पना, रंगोली (पारंपरिक चित्र)",
+        english: "Traditional Maithili floor art",
+        example: "पाबनि पर आँगन में अरिपन देल जाइत अछि।"
+      },
+      {
+        maithili: "पाग",
+        pos: "संज्ञा",
+        hindi: "मिथिला की पारंपरिक पगड़ी",
+        english: "Traditional Maithili headgear",
+        example: "पाग मिथिलाक सम्मानक प्रतीक अछि।"
+      },
+      {
+        maithili: "हमार / हमर",
+        pos: "सर्वनाम",
+        hindi: "मेरा",
+        english: "My / Mine",
+        example: "ई हमर गामक पोखरि अछि।"
+      },
+      {
+        maithili: "अहाँ",
+        pos: "सर्वनाम",
+        hindi: "आप (आदरसूचक)",
+        english: "You (respectful)",
+        example: "अहाँ केना छी?"
+      }
+      // इसी फॉर्मेट में आप 100-200 सैंपल शब्द नीचे जोड़ते जा सकते हैं।
+    ];
+
+    const wordGrid = document.getElementById("wordGrid");
+    const searchInput = document.getElementById("wordSearch");
+    const noResults = document.getElementById("noResults");
+
+    function renderWords(list) {
+      wordGrid.innerHTML = "";
+      if (list.length === 0) {
+        noResults.style.display = "block";
+        return;
+      }
+      noResults.style.display = "none";
+
+      list.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "word-card";
+        card.innerHTML = `
+          <div class="word-head">
+            <span class="word-title">${item.maithili}</span>
+            <span class="word-pos">${item.pos}</span>
+          </div>
+          <p class="meaning"><strong>हिंदी:</strong> ${item.hindi}</p>
+          <p class="meaning"><strong>English:</strong> ${item.english}</p>
+          ${item.example ? `<p class="example"><strong>उदाहरण:</strong> ${item.example}</p>` : ""}
+        `;
+        wordGrid.appendChild(card);
+      });
+    }
+
+    // शुरुआती रेंडर
+    renderWords(sampleWords);
+
+    // सैंपल लोकल फ़िल्टर
+    searchInput.addEventListener("input", () => {
+      const q = searchInput.value.trim().toLowerCase();
+      if (!q) {
+        renderWords(sampleWords);
+        return;
+      }
+      const filtered = sampleWords.filter(item =>
+        item.maithili.toLowerCase().includes(q) ||
+        item.hindi.toLowerCase().includes(q) ||
+        item.english.toLowerCase().includes(q)
+      );
+      renderWords(filtered);
+    });
+  </script>
+</body>
+</html>
